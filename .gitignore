@@ -1,0 +1,13 @@
+backend/app/routes/__pycache__/adaptive_quiz.cpython-311.pyc
+backend/app/routes/__pycache__/auth.cpython-311.pyc
+backend/app/routes/__pycache__/normal_quiz.cpython-311.pyc
+backend/app/routes/__pycache__/results.cpython-311.pyc
+backend/app/__pycache__/main.cpython-311.pyc
+backend/app/routes/__pycache__/auth.cpython-311.pyc
+backend/app/__pycache__/main.cpython-311.pyc
+backend/app/schemas/__pycache__/SubmitAdaptiveQuiz.cpython-311.pyc
+backend/app/schemas/__pycache__/SubmitNormalQuiz.cpython-311.pyc
+backend/app/schemas/__pycache__/QuestionSchema.cpython-311.pyc
+backend/app/routes/__pycache__/auth.cpython-311.pyc
+*.pyc
+/backend/app/__pycache__

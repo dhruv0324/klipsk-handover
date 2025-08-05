@@ -1,0 +1,31 @@
+# Web Framework and Server
+fastapi==0.115.14
+uvicorn==0.27.1
+python-dotenv==1.1.1
+python-multipart==0.0.9  # For file uploads
+
+# Database and Authentication
+supabase==2.3.4
+pydantic[email]==2.11.7
+httpx==0.28.1  # Required by supabase client
+
+# AI and ML
+together==0.2.8  # For LLaMA model integration
+openai>=1.2.3   # For potential OpenAI integration
+gpt4all>=2.0.0  # For local model support
+
+# Web Scraping and Data Processing
+requests==2.31.0
+beautifulsoup4==4.13.4
+pandas==2.3.0
+openpyxl==3.1.2  # For Excel file handling
+
+# Utilities
+python-jose[cryptography]>=3.3.0  # For JWT handling
+passlib[bcrypt]>=1.7.4  # For password hashing
+email-validator==2.2.0  # For email validation
+uuid==1.30       # For UUID generation
+
+# Testing
+pytest==8.0.2
+pytest-mock==3.14.1
